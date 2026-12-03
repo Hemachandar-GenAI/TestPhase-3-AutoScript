@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://www.tranehome.com",
+  "defaultRoute": "/houses/3354024/edit",
+  "storageStatePath": "playwright/.auth/user.json",
+  "headless": false,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}

@@ -1,0 +1,17 @@
+.venv/
+.env
+data/cache/
+output/
+__pycache__/
+*.pyc
+node_modules/
+.env
+dist/
+reports/
+.venv/
+.git/
+.vs/
+output/	
+test-results/
+playwright-report/
+.features-gen/

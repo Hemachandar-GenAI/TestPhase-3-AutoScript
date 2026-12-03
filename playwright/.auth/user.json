@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.1271325018.1793591933",
+      "domain": ".tranehome.com",
+      "path": "/",
+      "expires": 1828151934.551832,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_SchlagePortal_session",
+      "value": "PILZxdH0lF%2FNqYX4zjmqwK7KaTQ3qEw8wqZLfpoyZj%2F1Muncs73fCRNhdydQx8Jdskj7XU2KbhStqzKJLqayPFi%2FRqY8vZMgvvmCqHBEywa2nLf3D1Ng4c82445GYyyiRu2XKQJu3QEokMSUt29oQbyl4AX7orDoWZzxDJC7aSGo4caOmE1yIDQUC%2BFVL5OO6EhqBVXg5sHsnWkjR2JXi5S5ae3Sqe0mekkFwy7tr3%2FAprlMcCAr21n4Y9xTjTxKOPHzgonhzX04KgXiQYp3j7MavwKKcnojuwU2aOQaA1AjrnQ%2B2e5osbMv25hcmkcVXGHupABfz%2FkWmESGZuRi8Ijr7Tb29q17sfF6WF%2FRdNja4GGn1fPaGSpv8U0vn7qIS2aI6B%2Fb%2BNfoOlPruthlLoOkUY1QjQ%3D%3D--g2Cw%2B1jjigLNofTF--muU%2B7LnrlCkmC4ERjwvyuQ%3D%3D",
+      "domain": "www.tranehome.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_F7TYDTBCJS",
+      "value": "GS2.1.s1793591932$o1$g1$t1793591934$j58$l0$h0",
+      "domain": ".tranehome.com",
+      "path": "/",
+      "expires": 1828151934.55351,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
